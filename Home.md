@@ -115,3 +115,4 @@ Every entity (or object) has the following properties:
   "properties": {}
 }
 ```
+
