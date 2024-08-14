@@ -98,10 +98,10 @@ In order to describe just the hierarchical data structure, it could be simply re
 However, this is not a valid YAML format. This package assumes that every entity in the data structure has a name and a type and describe it as a map with a single key "name{type}" and the value would be a list which contains the substructure. The entity without any subcomponents would be just a string "name{type}". The following is a valid YAML format which looks close to an item list. It is left to the application to reconstruct the hierarchical structure of entities. 
 ```yaml
 buildingA{Building}:
-- 1F{FLoor}:
+- 1F{Floor}:
   - 101{Room}
   - 102{Room}
-- 2F{FLoor}:
+- 2F{Floor}:
   - 201{Room}
   - 202{Room}  
 ```
