@@ -106,10 +106,10 @@ buildingA{Building}:
   - 202{Room}  
 ```
 
-Every entity (or object) has the following properties:
+Every entity (or object) has the following properties. The key "cType" is used since "type" is often used as a keyword in various programming languages including Python.
 ```json
 {
-  "type": "ObjectType",
+  "cType": "ObjectType",
   "name": "ObjectName",
   "children": [],
   "properties": {}
