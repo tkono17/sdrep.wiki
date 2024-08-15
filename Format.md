@@ -41,3 +41,6 @@ This section contains a list of ComponentType definitions.
 
 ## Properties section
 This section contains the property list of each named component as a map.
+
+## JSON format
+The command sdm-toJson.py will convert the YAML format into a JSON format where the shorthand notation "name{cType}: []" will be converted into an JSON object with "name", "cType" and "children" keys. 
