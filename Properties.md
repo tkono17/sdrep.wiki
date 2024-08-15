@@ -7,5 +7,7 @@ Basic properties of ComponentType and ComponentInstance are
 | children | list | default: [] |
 | properties | map | default: {} |
 
+The model and components section in [Format](https://github.com/tkono17/SdModel/wiki/Format) contains these data.
+
 ## Property list
 The properties field may contain any data as a key-value map.
