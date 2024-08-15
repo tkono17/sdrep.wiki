@@ -1,4 +1,4 @@
-# Components
+# Constructing models with components
 
 ## Structure of the model
 Many data models can be described as a tree or a graph. Both structures are constructed from nodes and edges connecting a pair of nodes. An edge can have a direction or non-directional. 
