@@ -86,7 +86,7 @@ floors:
 ```
 
 ## Data structure as an item list
-In order to describe just the hierarchical data structure, it could be simply realized as an item list as follows. Each line describes the "<name> : <type>" of the entity. 
+In order to describe just the hierarchical data structure, it could be simply realized as an item list as follows. Each line describes the ```<name> : <type>``` of the entity. 
 - buildingA : Building
   - 1F : Floor
     - 101 : Room
