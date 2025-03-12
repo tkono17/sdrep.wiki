@@ -1,4 +1,4 @@
-# Modeling structured data with item list
+# Modeling structured data in one page
 
 ## Structured data description
 There are a number of text-based format to describe structured data, i.e. XML, JSON or YAML. To describe a model of rooms in a building, it can look something like below in XML and JSON, respectively.
